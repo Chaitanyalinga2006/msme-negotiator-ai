@@ -1,0 +1,46 @@
+# Environment files (commit only explicitly named safe templates)
+.env
+.env.*
+!.env.example
+!**/.env.example
+**/.env
+
+# Local secrets and credentials
+.secrets/
+secrets/
+credentials.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Python
+__pycache__/
+*.py[cod]
+backend/.venv/
+**/.venv/
+.pytest_cache/
+**/.pytest_cache/
+*.db
+*.sqlite3
+.coverage
+htmlcov/
+
+# Node / Frontend
+**/node_modules/
+**/dist/
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+
+# Local data, logs, and temporary files
+*.log
+*.tmp
+*.bak
+*.backup
+*.sql
+*.dump
+
+# OS / IDE
+.DS_Store
+Thumbs.db
